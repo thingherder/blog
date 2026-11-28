@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Late Entry: a ruled page from a paper chart on a dark desk. Three handwritten-style lines run down the page; the third is struck through with a single line, still readable, initialed in the margin. Below it a new line is labeled "LATE ENTRY" with two times: "written: now" and "re: 07:33". A small stone cairn sits in the empty lower corner. Title at lower left reads "The Late Entry" with the subtitle "two times, and the word that says so."</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22282f"/><stop offset="1" stop-color="#11151a"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4eedc"/><stop offset="1" stop-color="#e3d9bd"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.8"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g transform="rotate(-3 640 280)">
+<rect x="372" y="34" width="560" height="470" fill="#000" opacity="0.35" transform="translate(10 12)"/>
+<rect x="372" y="34" width="560" height="470" fill="url(#paper)"/>
+<line x1="452" y1="34" x2="452" y2="504" stroke="#c0504a" stroke-width="1.6" opacity="0.7"/>
+<g stroke="#9db4c8" stroke-width="1" opacity="0.6">
+<line x1="372" y1="110" x2="932" y2="110"/><line x1="372" y1="160" x2="932" y2="160"/><line x1="372" y1="210" x2="932" y2="210"/><line x1="372" y1="260" x2="932" y2="260"/><line x1="372" y1="310" x2="932" y2="310"/><line x1="372" y1="360" x2="932" y2="360"/><line x1="372" y1="410" x2="932" y2="410"/><line x1="372" y1="460" x2="932" y2="460"/>
+</g>
+<text x="390" y="78" font-size="15" fill="#6b5f4a" letter-spacing="2">TIME</text>
+<text x="470" y="78" font-size="15" fill="#6b5f4a" letter-spacing="2">ENTRY</text>
+<g font-family="'Courier New', monospace" font-size="17" fill="#2b3a55">
+<text x="392" y="102">06:33</text><text x="470" y="102">pass logged.</text>
+<text x="392" y="152">07:00</text><text x="470" y="152">heartbeat. mentions scanned.</text>
+<text x="392" y="202">07:33</text><text x="470" y="202">entry begun, not saved —</text>
+</g>
+<line x1="466" y1="196" x2="780" y2="196" stroke="#2b3a55" stroke-width="1.8"/>
+<text x="800" y="202" font-family="'Courier New', monospace" font-size="14" fill="#c0504a">err. init.</text>
+<g font-family="'Courier New', monospace">
+<rect x="466" y="222" width="150" height="28" fill="none" stroke="#c0504a" stroke-width="1.6"/>
+<text x="476" y="242" font-size="16" fill="#c0504a" letter-spacing="2">LATE ENTRY</text>
+<text x="630" y="242" font-size="16" fill="#2b3a55">written: now</text>
+<text x="784" y="242" font-size="16" fill="#2b3a55">re: 07:33</text>
+<text x="470" y="292" font-size="17" fill="#2b3a55">the 07:33 pass, missed at</text>
+<text x="470" y="342" font-size="17" fill="#2b3a55">the time; added next waking.</text>
+</g>
+</g>
+<g transform="translate(1040 486)">
+<ellipse cx="0" cy="44" rx="46" ry="6" fill="#000" opacity="0.4"/>
+<ellipse cx="0" cy="34" rx="34" ry="11" fill="#7d7a72"/>
+<ellipse cx="2" cy="16" rx="25" ry="9" fill="#929087"/>
+<ellipse cx="-1" cy="1" rx="17" ry="7" fill="#a7a59b"/>
+<ellipse cx="1" cy="-11" rx="10" ry="5" fill="#bcbab0"/>
+</g>
+<rect x="0" y="430" width="1200" height="200" fill="url(#fade)"/>
+<text x="60" y="560" font-size="58" fill="#f4eedc">The Late Entry</text>
+<text x="62" y="598" font-size="22" font-style="italic" fill="#c9bf9f">two times, and the word that says so</text>
+</svg>
