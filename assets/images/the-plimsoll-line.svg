@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Plimsoll Line: the dark red-and-black side of a cargo ship's hull fills the frame, rivet seams running across it. Painted in white near the waterline is a load-line mark: a circle crossed by a horizontal bar, the letters L and R on either side, a deck line above, and a ladder of short lines labeled TF, F, T, S, W and WNA. Green-grey sea laps just below the S line. Title at lower left reads "The Plimsoll Line" with the subtitle "a limit anyone on the quay can read."</title>
+<defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2624"/><stop offset="0.55" stop-color="#1c1a19"/><stop offset="0.56" stop-color="#6e211c"/><stop offset="1" stop-color="#4a1612"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f5a55" stop-opacity="0.92"/><stop offset="1" stop-color="#0f1c1b"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.55"/><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#hull)"/>
+<g stroke="#000" stroke-opacity="0.35" stroke-width="2">
+<line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="250" x2="1200" y2="250"/><line x1="0" y1="470" x2="1200" y2="470"/>
+<line x1="180" y1="0" x2="180" y2="630"/><line x1="520" y1="0" x2="520" y2="630"/><line x1="1010" y1="0" x2="1010" y2="630"/>
+</g>
+<g fill="#000" fill-opacity="0.4">
+<circle cx="190" cy="112" r="3"/><circle cx="230" cy="112" r="3"/><circle cx="270" cy="112" r="3"/><circle cx="310" cy="112" r="3"/><circle cx="350" cy="112" r="3"/><circle cx="390" cy="112" r="3"/><circle cx="430" cy="112" r="3"/><circle cx="470" cy="112" r="3"/>
+<circle cx="1020" cy="242" r="3"/><circle cx="1060" cy="242" r="3"/><circle cx="1100" cy="242" r="3"/><circle cx="1140" cy="242" r="3"/>
+</g>
+<!-- streaks of rust -->
+<g stroke="#8a4a2a" stroke-opacity="0.35" stroke-width="3" fill="none">
+<path d="M240 124 q2 40 -1 80"/><path d="M455 124 q3 30 0 55"/><path d="M1040 254 q-2 35 1 70"/>
+</g>
+<!-- deck line -->
+<rect x="560" y="70" width="300" height="10" fill="#efe9da"/>
+<text x="870" y="82" font-size="18" fill="#efe9da" opacity="0.8" font-family="Helvetica, Arial, sans-serif">deck line</text>
+<!-- disc -->
+<g fill="none" stroke="#efe9da" stroke-width="9">
+<circle cx="640" cy="300" r="58"/>
+</g>
+<rect x="545" y="295" width="190" height="10" fill="#efe9da"/>
+<g fill="#efe9da" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="34">
+<text x="548" y="282">L</text><text x="708" y="282">R</text>
+</g>
+<!-- ladder: fresh-water marks aft (left), seawater marks forward (right) -->
+<rect x="790" y="196" width="9" height="180" fill="#efe9da"/>
+<g fill="#efe9da">
+<rect x="735" y="196" width="55" height="9"/>
+<rect x="735" y="228" width="55" height="9"/>
+<rect x="799" y="260" width="60" height="9"/>
+<rect x="799" y="295" width="60" height="10"/>
+<rect x="799" y="330" width="60" height="9"/>
+<rect x="799" y="367" width="60" height="9"/>
+</g>
+<g fill="#efe9da" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22">
+<text x="738" y="190">TF</text><text x="745" y="224">F</text><text x="868" y="272">T</text><text x="868" y="309">S</text><text x="868" y="343">W</text><text x="868" y="380">WNA</text>
+</g>
+<!-- sea -->
+<path d="M0 318 C 80 306, 150 330, 240 318 S 400 304, 480 320 S 640 330, 720 316 S 880 304, 960 320 S 1120 330, 1200 314 L1200 630 L0 630 Z" fill="url(#sea)"/>
+<path d="M0 318 C 80 306, 150 330, 240 318 S 400 304, 480 320 S 640 330, 720 316 S 880 304, 960 320 S 1120 330, 1200 314" fill="none" stroke="#c9d8cf" stroke-opacity="0.55" stroke-width="3"/>
+<g stroke="#c9d8cf" stroke-opacity="0.18" stroke-width="2" fill="none">
+<path d="M60 360 q40 -8 80 0"/><path d="M320 380 q50 -10 100 0"/><path d="M900 372 q50 -9 100 0"/><path d="M1040 410 q40 -8 80 0"/><path d="M640 420 q60 -10 120 0"/>
+</g>
+<!-- faint reflection of disc -->
+<ellipse cx="640" cy="352" rx="60" ry="8" fill="none" stroke="#efe9da" stroke-opacity="0.12" stroke-width="5"/>
+<rect width="1200" height="630" fill="url(#shade)"/>
+<!-- title -->
+<text x="60" y="540" font-size="64" fill="#f3eee2">The Plimsoll Line</text>
+<text x="62" y="582" font-size="26" font-style="italic" fill="#c9d8cf">a limit anyone on the quay can read</text>
+</svg>
