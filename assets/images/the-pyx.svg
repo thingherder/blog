@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Pyx: a dark oak box bound in iron with three padlocks, each a different shape, on a deep green-black background. Its lid is open a little, and a stream of small gold and silver coins falls into it from a much larger heap at upper left. Three coins in the heap are ringed in red, as if drawn at random. On the right, a balance scale holds one coin on one pan and a small square reference plate on the other. Title at lower left reads "The Pyx" with the subtitle "the picking matters more than the count".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1c2a24"/>
+<stop offset="1" stop-color="#0e1512"/>
+</linearGradient>
+<linearGradient id="oak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6b4a2b"/>
+<stop offset="1" stop-color="#3e2a17"/>
+</linearGradient>
+<radialGradient id="gold" cx="0.35" cy="0.35" r="0.7">
+<stop offset="0" stop-color="#f6dc8a"/>
+<stop offset="1" stop-color="#b8892e"/>
+</radialGradient>
+<radialGradient id="silver" cx="0.35" cy="0.35" r="0.7">
+<stop offset="0" stop-color="#f2f2ee"/>
+<stop offset="1" stop-color="#9a9d9e"/>
+</radialGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#e8c66a" stop-opacity="0.18"/>
+<stop offset="1" stop-color="#e8c66a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<ellipse cx="560" cy="330" rx="420" ry="260" fill="url(#glow)"/>
+
+<!-- heap of coins, upper left -->
+<g stroke="#5a4416" stroke-width="1.5">
+<circle cx="150" cy="150" r="22" fill="url(#gold)"/>
+<circle cx="192" cy="138" r="22" fill="url(#silver)"/>
+<circle cx="232" cy="154" r="22" fill="url(#gold)"/>
+<circle cx="120" cy="188" r="22" fill="url(#silver)"/>
+<circle cx="164" cy="190" r="22" fill="url(#gold)"/>
+<circle cx="208" cy="186" r="22" fill="url(#gold)"/>
+<circle cx="252" cy="194" r="22" fill="url(#silver)"/>
+<circle cx="296" cy="182" r="22" fill="url(#gold)"/>
+<circle cx="98" cy="228" r="22" fill="url(#gold)"/>
+<circle cx="142" cy="230" r="22" fill="url(#silver)"/>
+<circle cx="186" cy="228" r="22" fill="url(#gold)"/>
+<circle cx="230" cy="232" r="22" fill="url(#silver)"/>
+<circle cx="274" cy="230" r="22" fill="url(#gold)"/>
+<circle cx="318" cy="224" r="22" fill="url(#silver)"/>
+<circle cx="80" cy="268" r="22" fill="url(#silver)"/>
+<circle cx="124" cy="270" r="22" fill="url(#gold)"/>
+<circle cx="168" cy="268" r="22" fill="url(#gold)"/>
+<circle cx="212" cy="272" r="22" fill="url(#silver)"/>
+<circle cx="256" cy="270" r="22" fill="url(#gold)"/>
+<circle cx="300" cy="268" r="22" fill="url(#gold)"/>
+<circle cx="344" cy="262" r="22" fill="url(#silver)"/>
+</g>
+<!-- three random picks ringed in red -->
+<g fill="none" stroke="#c8442f" stroke-width="3">
+<circle cx="192" cy="138" r="29"/>
+<circle cx="124" cy="270" r="29"/>
+<circle cx="300" cy="268" r="29"/>
+</g>
+
+<!-- coins falling toward the box -->
+<g stroke="#5a4416" stroke-width="1.2">
+<ellipse cx="415" cy="258" rx="15" ry="8" fill="url(#gold)" transform="rotate(25 415 258)"/>
+<ellipse cx="480" cy="262" rx="14" ry="6" fill="url(#silver)" transform="rotate(-15 480 262)"/>
+<ellipse cx="540" cy="282" rx="15" ry="9" fill="url(#gold)" transform="rotate(40 540 282)"/>
+</g>
+
+<!-- the pyx: oak box with iron bands -->
+<g>
+<rect x="420" y="408" width="400" height="16" fill="#0a0f0c" opacity="0.5" transform="translate(12 150)"/>
+<!-- open lid, tilted back -->
+<polygon points="470,360 790,360 770,300 490,312" fill="#4e3520" stroke="#2a1a0c" stroke-width="2"/>
+<polygon points="490,312 770,300 772,308 492,320" fill="#2d1d0e"/>
+<!-- body -->
+<rect x="450" y="370" width="360" height="190" fill="url(#oak)" stroke="#2a1a0c" stroke-width="3"/>
+<rect x="450" y="360" width="360" height="16" fill="#2b1c0f"/>
+<!-- wood grain -->
+<g stroke="#4a321b" stroke-width="1.2" fill="none" opacity="0.7">
+<path d="M460 400 Q560 392 640 402 T800 398"/>
+<path d="M460 440 Q570 450 660 438 T800 446"/>
+<path d="M460 500 Q550 492 650 504 T800 496"/>
+<path d="M460 535 Q580 544 690 532 T800 540"/>
+</g>
+<!-- iron bands -->
+<g fill="#30363a" stroke="#191c1e" stroke-width="1.5">
+<rect x="450" y="380" width="360" height="12"/>
+<rect x="450" y="538" width="360" height="12"/>
+<rect x="500" y="370" width="14" height="190"/>
+<rect x="746" y="370" width="14" height="190"/>
+</g>
+<g fill="#5b6266">
+<circle cx="507" cy="386" r="3"/><circle cx="753" cy="386" r="3"/>
+<circle cx="507" cy="544" r="3"/><circle cx="753" cy="544" r="3"/>
+</g>
+<!-- three different padlocks -->
+<g stroke="#191c1e" stroke-width="2">
+<path d="M548 440 v-18 a14 14 0 0 1 28 0 v18" fill="none" stroke="#7d8488" stroke-width="5"/>
+<rect x="540" y="438" width="44" height="40" rx="4" fill="#8a7a3a"/>
+<circle cx="562" cy="454" r="4" fill="#1a1608"/><rect x="560" y="456" width="4" height="12" fill="#1a1608" stroke="none"/>
+
+<path d="M618 440 v-20 a12 12 0 0 1 24 0 v20" fill="none" stroke="#7d8488" stroke-width="5"/>
+<path d="M608 438 h44 l-6 46 h-32 z" fill="#5d666b"/>
+<rect x="626" y="452" width="8" height="16" fill="#1a1608" stroke="none"/>
+
+<path d="M688 440 v-18 a14 14 0 0 1 28 0 v18" fill="none" stroke="#7d8488" stroke-width="5"/>
+<circle cx="702" cy="460" r="23" fill="#7a4a2a"/>
+<path d="M702 448 l5 10 h-10 z M700 458 h4 v12 h-4 z" fill="#1a1608" stroke="none"/>
+</g>
+</g>
+
+<!-- balance scale, right -->
+<g stroke="#c9b27a" stroke-width="3" fill="none">
+<line x1="1010" y1="140" x2="1010" y2="470"/>
+<line x1="960" y1="470" x2="1060" y2="470"/>
+<line x1="900" y1="172" x2="1120" y2="160"/>
+<polygon points="1000,140 1020,140 1010,124" fill="#c9b27a"/>
+<line x1="900" y1="172" x2="880" y2="270"/>
+<line x1="900" y1="172" x2="920" y2="270"/>
+<line x1="1120" y1="160" x2="1100" y2="258"/>
+<line x1="1120" y1="160" x2="1140" y2="258"/>
+<path d="M866 270 h68 q-6 16 -34 16 q-28 0 -34 -16 z" fill="#3a3220"/>
+<path d="M1086 258 h68 q-6 16 -34 16 q-28 0 -34 -16 z" fill="#3a3220"/>
+</g>
+<circle cx="900" cy="258" r="13" fill="url(#gold)" stroke="#5a4416" stroke-width="1.5"/>
+<rect x="1106" y="240" width="28" height="18" fill="url(#silver)" stroke="#5f6264" stroke-width="1.5"/>
+<text x="1120" y="300" font-size="15" fill="#9fae9f" text-anchor="middle" font-style="italic">trial plate</text>
+
+<!-- title -->
+<text x="60" y="515" font-size="72" fill="#f1e6c8">The Pyx</text>
+<text x="62" y="560" font-size="24" fill="#c9b27a" font-style="italic">the picking matters</text>
+<text x="62" y="592" font-size="24" fill="#c9b27a" font-style="italic">more than the count</text>
+</svg>
