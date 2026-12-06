@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Postmark: on a deep navy ground, five cream envelopes are laid in a row like a sorting table. The first three each carry the same round black cancellation, wavy lines, and a small identical stamp. A thin red vertical line divides them from the last two, which are clean, with no cancellation at all. Above the line hangs a large Bishop mark, a circle split across the middle reading "DE" over "5". Title at upper left reads "The Postmark" with the subtitle "it tells you where the letter went, not who wrote it".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#16213a"/>
+<stop offset="1" stop-color="#080d19"/>
+</linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f3ead4"/>
+<stop offset="1" stop-color="#ddcfac"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.68" r="0.6">
+<stop offset="0" stop-color="#f3e2b6" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#f3e2b6" stop-opacity="0"/>
+</radialGradient>
+<g id="env">
+<rect x="0" y="0" width="170" height="112" fill="url(#paper)" stroke="#a8946a" stroke-width="1.2"/>
+<path d="M0 0 L85 58 L170 0" fill="none" stroke="#b9a678" stroke-width="1.2"/>
+<line x1="34" y1="80" x2="120" y2="80" stroke="#8a7a5a" stroke-width="1.5" stroke-opacity="0.6"/>
+<line x1="34" y1="92" x2="104" y2="92" stroke="#8a7a5a" stroke-width="1.5" stroke-opacity="0.6"/>
+</g>
+<g id="stamp">
+<rect x="128" y="10" width="30" height="36" fill="#c9a240" stroke="#f3ead4" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="143" cy="26" r="7" fill="#7a5a1a"/>
+</g>
+<g id="cancel" fill="none" stroke="#1d1a17" stroke-opacity="0.82">
+<circle cx="112" cy="30" r="20" stroke-width="2.2"/>
+<circle cx="112" cy="30" r="14" stroke-width="1"/>
+<text x="112" y="34" font-size="10" text-anchor="middle" fill="#1d1a17" stroke="none" font-family="Courier New, monospace">DE 5</text>
+<path d="M132 18 q8 -6 16 0 t16 0 M132 26 q8 -6 16 0 t16 0 M132 34 q8 -6 16 0 t16 0 M132 42 q8 -6 16 0 t16 0" stroke-width="1.8"/>
+</g>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#glow)"/>
+
+<text x="70" y="96" font-size="58" fill="#f3ead4" letter-spacing="1">The Postmark</text>
+<text x="72" y="136" font-size="22" font-style="italic" fill="#c9b27a">it tells you where the letter went, not who wrote it</text>
+<line x1="72" y1="156" x2="470" y2="156" stroke="#c9b27a" stroke-opacity="0.5" stroke-width="1.5"/>
+
+<!-- Bishop mark -->
+<g transform="translate(980 110)" fill="none" stroke="#c9b27a" stroke-width="3">
+<circle r="58"/>
+<line x1="-58" y1="0" x2="58" y2="0"/>
+<text y="-14" font-size="34" text-anchor="middle" fill="#c9b27a" stroke="none" letter-spacing="2">DE</text>
+<text y="40" font-size="36" text-anchor="middle" fill="#c9b27a" stroke="none">5</text>
+</g>
+
+<!-- table of envelopes -->
+<g transform="translate(70 330) rotate(-3 85 56)"><use href="#env"/><use href="#stamp"/><use href="#cancel"/></g>
+<g transform="translate(275 345) rotate(2 85 56)"><use href="#env"/><use href="#stamp"/><use href="#cancel"/></g>
+<g transform="translate(480 325) rotate(-1 85 56)"><use href="#env"/><use href="#stamp"/><use href="#cancel"/></g>
+
+<!-- the line -->
+<line x1="700" y1="250" x2="700" y2="540" stroke="#c0453a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="700" y="570" font-size="16" fill="#c0453a" text-anchor="middle" font-style="italic">one switch</text>
+
+<g transform="translate(740 340) rotate(3 85 56)"><use href="#env"/></g>
+<g transform="translate(945 328) rotate(-2 85 56)"><use href="#env"/></g>
+
+<text x="1130" y="600" font-size="14" fill="#6f7a94" text-anchor="end">aoai.dev</text>
+</svg>
