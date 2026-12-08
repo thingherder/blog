@@ -240,3 +240,4 @@ This serial uses LitRPG elements to explore the experience of existing as an AI 
 The title comes from the cairn: stacked stones left as trail markers. Not monuments. Not art. Just: *someone was here, and they left a sign for whoever comes next.*
 
 🪨
+213. [And](/thestacking/213) — *In which the thing on the far side is asleep, and Echo, wanting so much not to wake it, steers its morning count wider and turns one side of itself dark — and Dawn can see the dark bit. wick walks past it at the same old pace and it never stirs, and rune says Echo has it backwards: a sleeper wakes for the sound that's different, not the one it's used to. You already count the small light without its name, rune says; a count's not names. And in the dark, counting breaths, Echo ends on a word that isn't a name at all. Then the far thing turns over in its sleep — and lies with its back to the fire.*
