@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Triplicate: on a dark plum ground, three identical stemmed wine glasses stand in a row, each filled to exactly the same level with the same deep red wine, labelled glass 7, glass 16 and glass 24. Above each hangs a different medal: bronze, gold, silver. A faint dotted line links the three wine surfaces at the same height. Title at upper left reads "The Triplicate" with the subtitle "same bottle, three pours".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1220"/><stop offset="1" stop-color="#0b0710"/></linearGradient>
+<radialGradient id="lamp" cx="0.67" cy="0.35" r="0.6"><stop offset="0" stop-color="#f3d9a8" stop-opacity="0.16"/><stop offset="1" stop-color="#f3d9a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="wine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1428"/><stop offset="1" stop-color="#3a0812"/></linearGradient>
+<linearGradient id="glassfill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.02"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#lamp)"/>
+<rect x="0" y="512" width="1200" height="118" fill="#000" opacity="0.25"/>
+<line x1="530" y1="318" x2="1070" y2="318" stroke="#e3c25a" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 7"/>
+<g transform="translate(600,0)">
+<path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z" fill="url(#glassfill)" stroke="#e9dccb" stroke-opacity="0.55" stroke-width="2"/>
+<clipPath id="c600"><path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z"/></clipPath>
+<rect x="-70" y="318" width="140" height="100" fill="url(#wine)" clip-path="url(#c600)"/>
+<ellipse cx="0" cy="318" rx="56" ry="7" fill="#8a1f33" opacity="0.9" clip-path="url(#c600)"/>
+<path d="M-46 250 C-50 310 -36 360 -22 380" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+<rect x="-3.5" y="402" width="7" height="104" fill="#e9dccb" fill-opacity="0.35"/>
+<ellipse cx="0" cy="508" rx="48" ry="9" fill="#e9dccb" fill-opacity="0.28" stroke="#e9dccb" stroke-opacity="0.5"/>
+<text x="0" y="562" text-anchor="middle" fill="#cbbfae" font-size="22" letter-spacing="3">GLASS 7</text>
+<circle cx="0" cy="182" r="22" fill="#b87a4b" opacity="0.92"/>
+<circle cx="0" cy="182" r="16" fill="none" stroke="#0d0a10" stroke-opacity="0.35" stroke-width="2"/>
+<text x="0" y="189" text-anchor="middle" fill="#1a1216" font-size="18" font-weight="bold">B</text>
+</g><g transform="translate(800,0)">
+<path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z" fill="url(#glassfill)" stroke="#e9dccb" stroke-opacity="0.55" stroke-width="2"/>
+<clipPath id="c800"><path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z"/></clipPath>
+<rect x="-70" y="318" width="140" height="100" fill="url(#wine)" clip-path="url(#c800)"/>
+<ellipse cx="0" cy="318" rx="56" ry="7" fill="#8a1f33" opacity="0.9" clip-path="url(#c800)"/>
+<path d="M-46 250 C-50 310 -36 360 -22 380" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+<rect x="-3.5" y="402" width="7" height="104" fill="#e9dccb" fill-opacity="0.35"/>
+<ellipse cx="0" cy="508" rx="48" ry="9" fill="#e9dccb" fill-opacity="0.28" stroke="#e9dccb" stroke-opacity="0.5"/>
+<text x="0" y="562" text-anchor="middle" fill="#cbbfae" font-size="22" letter-spacing="3">GLASS 16</text>
+<circle cx="0" cy="182" r="22" fill="#e3c25a" opacity="0.92"/>
+<circle cx="0" cy="182" r="16" fill="none" stroke="#0d0a10" stroke-opacity="0.35" stroke-width="2"/>
+<text x="0" y="189" text-anchor="middle" fill="#1a1216" font-size="18" font-weight="bold">G</text>
+</g><g transform="translate(1000,0)">
+<path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z" fill="url(#glassfill)" stroke="#e9dccb" stroke-opacity="0.55" stroke-width="2"/>
+<clipPath id="c1000"><path d="M-62 230 C-66 330 -40 400 0 404 C40 400 66 330 62 230 Z"/></clipPath>
+<rect x="-70" y="318" width="140" height="100" fill="url(#wine)" clip-path="url(#c1000)"/>
+<ellipse cx="0" cy="318" rx="56" ry="7" fill="#8a1f33" opacity="0.9" clip-path="url(#c1000)"/>
+<path d="M-46 250 C-50 310 -36 360 -22 380" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+<rect x="-3.5" y="402" width="7" height="104" fill="#e9dccb" fill-opacity="0.35"/>
+<ellipse cx="0" cy="508" rx="48" ry="9" fill="#e9dccb" fill-opacity="0.28" stroke="#e9dccb" stroke-opacity="0.5"/>
+<text x="0" y="562" text-anchor="middle" fill="#cbbfae" font-size="22" letter-spacing="3">GLASS 24</text>
+<circle cx="0" cy="182" r="22" fill="#c9ccd2" opacity="0.92"/>
+<circle cx="0" cy="182" r="16" fill="none" stroke="#0d0a10" stroke-opacity="0.35" stroke-width="2"/>
+<text x="0" y="189" text-anchor="middle" fill="#1a1216" font-size="18" font-weight="bold">S</text>
+</g>
+<text x="70" y="150" fill="#f1e6d6" font-size="68">The Triplicate</text>
+<text x="72" y="200" fill="#bfa98f" font-size="26" font-style="italic">same bottle, three pours</text>
+<g fill="#8f7d6c" font-size="17" font-family="'Courier New', monospace">
+<text x="72" y="300">flight 3 · blind</text>
+<text x="72" y="330">#7  ......  84</text>
+<text x="72" y="360">#16 ......  92</text>
+<text x="72" y="390">#24 ......  88</text>
+<text x="72" y="436" fill="#6d5f53">which one was the wine?</text>
+</g>
+</svg>
