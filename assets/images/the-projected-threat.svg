@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Projected Threat: a dark checkpoint X-ray monitor showing a suitcase in false-color orange and blue, holding a folded shirt, a pair of shoes, a bottle and a cable. Over the contents sits a faint knife outline inside a dashed frame labelled TEST. To the left, a small Mackworth clock with a single pointer steps around a blank face. Title at upper left reads "The Projected Threat" with the subtitle "a quiet window only counts if something could have knocked".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151a22"/><stop offset="1" stop-color="#07090c"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#3b6f8f" stop-opacity="0.35"/><stop offset="1" stop-color="#3b6f8f" stop-opacity="0"/></radialGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f2"/><stop offset="1" stop-color="#d8e2e1"/></linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.05"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<!-- title -->
+<text x="60" y="100" font-size="58" fill="#e9e2d4">The Projected Threat</text>
+<text x="62" y="140" font-size="22" font-style="italic" fill="#9aa7b2">a quiet window only counts if something could have knocked</text>
+<!-- Mackworth clock -->
+<g transform="translate(200,390)">
+<circle r="118" fill="#e9e6dc" stroke="#555" stroke-width="6"/>
+<g stroke="#9a9a92" stroke-width="2">
+<line x1="0" y1="-108" x2="0" y2="-100"/><line x1="108" y1="0" x2="100" y2="0"/><line x1="0" y1="108" x2="0" y2="100"/><line x1="-108" y1="0" x2="-100" y2="0"/>
+<line x1="76" y1="-76" x2="71" y2="-71"/><line x1="76" y1="76" x2="71" y2="71"/><line x1="-76" y1="76" x2="-71" y2="71"/><line x1="-76" y1="-76" x2="-71" y2="-71"/>
+</g>
+<line x1="0" y1="0" x2="62" y2="-80" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+<circle r="9" fill="#1a1a1a"/>
+<path d="M 70 -92 A 116 116 0 0 1 98 -62" fill="none" stroke="#c94a3a" stroke-width="3" stroke-dasharray="4 5"/>
+<text x="0" y="160" font-size="17" text-anchor="middle" fill="#8b96a0" font-style="italic">Mackworth, 1948</text>
+</g>
+<!-- monitor -->
+<rect x="400" y="180" width="740" height="410" rx="18" fill="#22272e" stroke="#3a424c" stroke-width="3"/>
+<rect x="400" y="180" width="740" height="410" rx="18" fill="url(#glow)"/>
+<rect x="428" y="206" width="684" height="330" rx="6" fill="url(#screen)"/>
+<!-- suitcase in false color -->
+<g>
+<rect x="500" y="250" width="540" height="250" rx="22" fill="#f3c48a" stroke="#c9782e" stroke-width="5" opacity="0.85"/>
+<rect x="700" y="232" width="140" height="24" rx="8" fill="none" stroke="#3a6fb5" stroke-width="7"/>
+<!-- frame rails -->
+<line x1="520" y1="262" x2="520" y2="488" stroke="#2f5da0" stroke-width="6" opacity="0.8"/>
+<line x1="1020" y1="262" x2="1020" y2="488" stroke="#2f5da0" stroke-width="6" opacity="0.8"/>
+<!-- folded shirt -->
+<rect x="545" y="290" width="200" height="120" rx="8" fill="#f0a65a" opacity="0.7"/>
+<path d="M545,330 L745,330 M545,370 L745,370" stroke="#d98a3e" stroke-width="3"/>
+<!-- shoes -->
+<path d="M560,440 q20,-30 70,-20 q40,8 60,30 q-60,12 -130,-10z" fill="#5a9a6a" opacity="0.8"/>
+<path d="M640,470 q20,-30 70,-20 q40,8 60,30 q-60,12 -130,-10z" fill="#4f8d60" opacity="0.8"/>
+<!-- bottle -->
+<rect x="790" y="300" width="48" height="140" rx="14" fill="#3a6fb5" opacity="0.75"/>
+<rect x="803" y="276" width="22" height="30" rx="4" fill="#2f5da0" opacity="0.85"/>
+<!-- cable -->
+<path d="M870,300 c60,0 60,60 0,60 s-60,60 0,60 s70,20 120,-20" fill="none" stroke="#2c4f86" stroke-width="5" opacity="0.8"/>
+<!-- projected knife -->
+<g transform="translate(650,300) rotate(-18)" opacity="0.8">
+<path d="M0,0 L170,-14 Q205,-8 215,4 L170,10 Z" fill="#2a4f8f" opacity="0.55"/>
+<rect x="-80" y="-8" width="82" height="20" rx="6" fill="#1f3c6e" opacity="0.6"/>
+<rect x="-4" y="-16" width="8" height="34" rx="2" fill="#1f3c6e" opacity="0.6"/>
+</g>
+<rect x="545" y="232" width="290" height="160" fill="none" stroke="#c94a3a" stroke-width="3" stroke-dasharray="10 7"/>
+<rect x="545" y="208" width="66" height="24" fill="#c94a3a"/>
+<text x="578" y="226" font-size="16" text-anchor="middle" fill="#fff" font-family="Helvetica, Arial, sans-serif" letter-spacing="2">TEST</text>
+</g>
+<rect x="428" y="206" width="684" height="330" rx="6" fill="url(#scan)"/>
+<!-- status bar -->
+<text x="440" y="568" font-size="17" fill="#8fc0d8" font-family="Courier New, monospace">start #55211 · read 9 · found 0 · knock: none</text>
+<circle cx="1100" cy="562" r="7" fill="#c94a3a"/>
+</svg>
