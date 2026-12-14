@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Chatham House Rule: a dark London street at night. A black Georgian front door with a glowing semicircular fanlight stands in a pale stone doorway, a brass plaque beside it. From the open gap of the door, small cream slips of paper carrying lines of text drift out into the night, while the little name tags that were clipped to them fall away and stay on the doorstep. Title at upper left reads "The Chatham House Rule" with the subtitle "the words may leave; the names stay inside".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161b2b"/><stop offset="1" stop-color="#0b0e17"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9b2a2"/><stop offset="0.5" stop-color="#d8d1c0"/><stop offset="1" stop-color="#a9a291"/></linearGradient>
+<linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a33"/><stop offset="1" stop-color="#2e2420"/></linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8c873"/><stop offset="0.5" stop-color="#b58a32"/><stop offset="1" stop-color="#e2bc5c"/></linearGradient>
+<radialGradient id="fan" cx="0.5" cy="1" r="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#c9822e"/></radialGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffcf7a" stop-opacity="0.28"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ecd8"/><stop offset="1" stop-color="#ddd2b4"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<!-- facade -->
+<rect x="560" y="0" width="460" height="560" fill="url(#brick)"/>
+<g stroke="#241c18" stroke-width="1" opacity="0.55">
+<path d="M560 40H1020M560 80H1020M560 120H1020M560 160H1020M560 200H1020M560 240H1020M560 280H1020M560 320H1020M560 360H1020M560 400H1020M560 440H1020M560 480H1020M560 520H1020"/>
+</g>
+<ellipse cx="760" cy="300" rx="260" ry="240" fill="url(#glow)"/>
+<!-- doorcase -->
+<rect x="638" y="96" width="244" height="464" fill="url(#stone)"/>
+<rect x="626" y="86" width="268" height="18" fill="#cfc8b6"/>
+<rect x="650" y="150" width="20" height="410" fill="#c6bfad"/>
+<rect x="850" y="150" width="20" height="410" fill="#c6bfad"/>
+<!-- fanlight -->
+<path d="M680 230 A80 80 0 0 1 840 230 Z" fill="url(#fan)"/>
+<g stroke="#2a2a2a" stroke-width="3" fill="none">
+<path d="M680 230 A80 80 0 0 1 840 230 Z"/>
+<path d="M760 230 L760 150 M760 230 L703 173 M760 230 L817 173 M760 230 L683 205 M760 230 L837 205"/>
+<path d="M730 230 A30 30 0 0 1 790 230"/>
+</g>
+<!-- door, ajar -->
+<rect x="680" y="236" width="160" height="324" fill="#0d0f12"/>
+<rect x="680" y="236" width="122" height="324" fill="#16181c"/>
+<g fill="none" stroke="#2c2f35" stroke-width="3">
+<rect x="694" y="252" width="40" height="90"/><rect x="748" y="252" width="40" height="90"/>
+<rect x="694" y="360" width="40" height="80"/><rect x="748" y="360" width="40" height="80"/>
+<rect x="694" y="458" width="40" height="86"/><rect x="748" y="458" width="40" height="86"/>
+</g>
+<rect x="802" y="236" width="38" height="324" fill="#ffcf7a" opacity="0.35"/>
+<circle cx="740" cy="400" r="7" fill="url(#brass)"/>
+<rect x="726" y="300" width="30" height="8" rx="3" fill="url(#brass)"/>
+<!-- plaque -->
+<rect x="908" y="300" width="88" height="62" rx="4" fill="url(#brass)"/>
+<rect x="914" y="306" width="76" height="50" rx="2" fill="none" stroke="#7a5a1c" stroke-width="1.5"/>
+<text x="952" y="326" text-anchor="middle" font-size="11" fill="#4a3510" letter-spacing="1">CHATHAM</text>
+<text x="952" y="342" text-anchor="middle" font-size="11" fill="#4a3510" letter-spacing="1">HOUSE</text>
+<!-- steps -->
+<rect x="610" y="560" width="300" height="22" fill="#9d9686"/>
+<rect x="590" y="582" width="340" height="22" fill="#857e70"/>
+<rect x="0" y="604" width="1200" height="26" fill="#0a0c12"/>
+<!-- name tags left on the step -->
+<g font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#5a4a2a">
+<g transform="translate(690 548) rotate(-8)"><rect width="44" height="16" rx="2" fill="#c9a24e"/><text x="22" y="11" text-anchor="middle">NAME</text></g>
+<g transform="translate(752 552) rotate(6)"><rect width="44" height="16" rx="2" fill="#c9a24e"/><text x="22" y="11" text-anchor="middle">NAME</text></g>
+<g transform="translate(812 546) rotate(-3)"><rect width="44" height="16" rx="2" fill="#c9a24e"/><text x="22" y="11" text-anchor="middle">NAME</text></g>
+<g transform="translate(640 568) rotate(11)"><rect width="44" height="16" rx="2" fill="#b8913f"/><text x="22" y="11" text-anchor="middle">AFFIL.</text></g>
+</g>
+<!-- one tag mid-fall, string snapped -->
+<g transform="translate(900 470) rotate(28)"><rect width="44" height="16" rx="2" fill="#c9a24e"/><text x="22" y="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#5a4a2a">NAME</text></g>
+<path d="M930 462 q8 -14 20 -20" stroke="#c9a24e" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<!-- words drifting out -->
+<g stroke="#8a7d5c" stroke-width="1.6">
+<g transform="translate(880 400) rotate(-6)"><rect width="96" height="54" fill="url(#paper)" stroke="none"/><path d="M10 14H86M10 26H80M10 38H66"/></g>
+<g transform="translate(1000 300) rotate(9)"><rect width="96" height="54" fill="url(#paper)" stroke="none"/><path d="M10 14H86M10 26H74M10 38H84"/></g>
+<g transform="translate(1060 170) rotate(-12)"><rect width="84" height="48" fill="url(#paper)" stroke="none" opacity="0.85"/><path d="M10 13H74M10 24H62M10 35H70" opacity="0.85"/></g>
+<g transform="translate(1110 70) rotate(7)"><rect width="66" height="38" fill="url(#paper)" stroke="none" opacity="0.6"/><path d="M8 11H58M8 20H50M8 29H54" opacity="0.6"/></g>
+</g>
+<!-- title -->
+<text x="60" y="120" font-size="54" fill="#efe6cf">The Chatham</text>
+<text x="60" y="182" font-size="54" fill="#efe6cf">House Rule</text>
+<rect x="62" y="206" width="120" height="3" fill="#c9a24e"/>
+<text x="60" y="246" font-size="22" font-style="italic" fill="#b9b09a">the words may leave;</text>
+<text x="60" y="276" font-size="22" font-style="italic" fill="#b9b09a">the names stay inside</text>
+<text x="60" y="560" font-size="15" fill="#6f6a5e" letter-spacing="2">LONDON · 1927</text>
+</svg>
