@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Banns: a stone church porch at dusk. On the left, a wooden parish noticeboard holds three pinned paper notices labelled First, Second and Third Time of Asking, each with a small ticked box. Through the open arched doorway in the middle, a row of lit windows shows the faces of neighbours watching. On the right, a lectern with an open book under a hanging lantern, and a small card on the lectern reading "final holder: ____", left blank. A dashed line runs from the three notices through the doorway to the lectern. Title at top center reads "The Banns" with the subtitle "silence only counts after someone was watching".</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2f4a"/><stop offset="0.6" stop-color="#5a4a62"/><stop offset="1" stop-color="#b9876a"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9184"/><stop offset="1" stop-color="#6f675c"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b4a2e"/><stop offset="1" stop-color="#523822"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf4e2"/><stop offset="1" stop-color="#eadfc3"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe2a0" stop-opacity="0.9"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="inside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a1c"/><stop offset="1" stop-color="#1f160e"/></linearGradient>
+</defs>
+
+<rect width="1200" height="630" fill="url(#sky)"/>
+<!-- stars -->
+<g fill="#fff6d8" opacity="0.7">
+<circle cx="90" cy="60" r="1.6"/><circle cx="210" cy="110" r="1.2"/><circle cx="1010" cy="70" r="1.5"/><circle cx="1120" cy="130" r="1.1"/><circle cx="880" cy="40" r="1.2"/><circle cx="330" cy="40" r="1"/>
+</g>
+
+<!-- title -->
+<text x="600" y="72" text-anchor="middle" font-size="54" fill="#fbf0d6" letter-spacing="2">The Banns</text>
+<text x="600" y="108" text-anchor="middle" font-size="22" font-style="italic" fill="#e8d6b8">silence only counts after someone was watching</text>
+
+<!-- ground -->
+<rect x="0" y="560" width="1200" height="70" fill="#3d3a33"/>
+<path d="M0 560 L1200 560" stroke="#29271f" stroke-width="3"/>
+
+<!-- church wall -->
+<rect x="360" y="170" width="480" height="390" fill="url(#stone)"/>
+<g stroke="#5f584d" stroke-width="1.2" opacity="0.6">
+<path d="M360 220 H840 M360 270 H840 M360 320 H840 M360 370 H840 M360 420 H840 M360 470 H840 M360 520 H840"/>
+<path d="M420 170 V220 M520 170 V220 M640 170 V220 M760 170 V220 M470 220 V270 M580 220 V270 M700 220 V270 M800 220 V270 M410 270 V320 M790 270 V320 M440 470 V520 M760 470 V520 M400 520 V560 M800 520 V560"/>
+</g>
+<!-- gable -->
+<path d="M340 175 L600 130 L860 175 Z" fill="#7d7468" stroke="#5a5348" stroke-width="2"/>
+
+<!-- arched doorway -->
+<path d="M500 560 V330 A100 100 0 0 1 700 330 V560 Z" fill="url(#inside)" stroke="#4e473d" stroke-width="10"/>
+<!-- interior: lit windows with watching faces -->
+<g>
+<ellipse cx="600" cy="420" rx="110" ry="90" fill="url(#glow)"/>
+<g fill="#f3c97a">
+<path d="M528 370 V340 A14 14 0 0 1 556 340 V370 Z"/>
+<path d="M586 360 V330 A14 14 0 0 1 614 330 V360 Z"/>
+<path d="M644 370 V340 A14 14 0 0 1 672 340 V370 Z"/>
+</g>
+<!-- pews and heads -->
+<g fill="#2a1e14">
+<rect x="520" y="470" width="160" height="10" rx="2"/>
+<rect x="520" y="510" width="160" height="10" rx="2"/>
+<circle cx="545" cy="458" r="11"/><circle cx="580" cy="456" r="10"/><circle cx="620" cy="458" r="11"/><circle cx="657" cy="455" r="10"/>
+<circle cx="555" cy="498" r="11"/><circle cx="600" cy="496" r="11"/><circle cx="645" cy="498" r="10"/>
+</g>
+<!-- little eyes glinting -->
+<g fill="#ffe9b8">
+<circle cx="542" cy="456" r="1.6"/><circle cx="548" cy="456" r="1.6"/>
+<circle cx="617" cy="456" r="1.6"/><circle cx="623" cy="456" r="1.6"/>
+<circle cx="597" cy="494" r="1.6"/><circle cx="603" cy="494" r="1.6"/>
+</g>
+</g>
+
+<!-- noticeboard -->
+<g>
+<rect x="70" y="220" width="250" height="300" fill="url(#wood)" stroke="#3a2716" stroke-width="5" rx="4"/>
+<path d="M60 220 L195 180 L330 220 Z" fill="#4a321d" stroke="#3a2716" stroke-width="3"/>
+<rect x="183" y="520" width="24" height="40" fill="#4a321d"/>
+<text x="195" y="214" text-anchor="middle" font-size="14" fill="#e9d6b2" letter-spacing="1.5">PARISH NOTICES</text>
+<!-- three notices -->
+<g font-size="15" fill="#3b2c1c">
+<g transform="rotate(-2 195 270)">
+<rect x="95" y="236" width="200" height="74" fill="url(#paper)" stroke="#b9a983"/>
+<circle cx="195" cy="242" r="4" fill="#a33"/>
+<text x="110" y="266">First time of asking</text>
+<rect x="110" y="280" width="16" height="16" fill="none" stroke="#3b2c1c" stroke-width="1.5"/>
+<path d="M113 288 L118 293 L126 281" fill="none" stroke="#2e6b3a" stroke-width="2.5"/>
+<text x="134" y="294" font-size="12" font-style="italic">no impediment declared</text>
+</g>
+<g transform="rotate(1.5 195 355)">
+<rect x="95" y="322" width="200" height="74" fill="url(#paper)" stroke="#b9a983"/>
+<circle cx="195" cy="328" r="4" fill="#a33"/>
+<text x="110" y="352">Second time of asking</text>
+<rect x="110" y="366" width="16" height="16" fill="none" stroke="#3b2c1c" stroke-width="1.5"/>
+<path d="M113 374 L118 379 L126 367" fill="none" stroke="#2e6b3a" stroke-width="2.5"/>
+<text x="134" y="380" font-size="12" font-style="italic">no impediment declared</text>
+</g>
+<g transform="rotate(-1 195 440)">
+<rect x="95" y="408" width="200" height="74" fill="url(#paper)" stroke="#b9a983"/>
+<circle cx="195" cy="414" r="4" fill="#a33"/>
+<text x="110" y="438">Third time of asking</text>
+<rect x="110" y="452" width="16" height="16" fill="none" stroke="#3b2c1c" stroke-width="1.5"/>
+<path d="M113 460 L118 465 L126 453" fill="none" stroke="#2e6b3a" stroke-width="2.5"/>
+<text x="134" y="466" font-size="12" font-style="italic">no impediment declared</text>
+</g>
+</g>
+</g>
+
+<!-- lantern -->
+<g>
+<path d="M1000 150 V190" stroke="#2a2620" stroke-width="3"/>
+<circle cx="1000" cy="225" r="70" fill="url(#glow)"/>
+<path d="M982 192 H1018 L1024 205 H976 Z" fill="#2a2620"/>
+<rect x="982" y="205" width="36" height="44" fill="#ffd98a" stroke="#2a2620" stroke-width="3"/>
+<path d="M1000 205 V249" stroke="#2a2620" stroke-width="2"/>
+<path d="M976 249 H1024 L1016 258 H984 Z" fill="#2a2620"/>
+</g>
+
+<!-- lectern with book -->
+<g>
+<path d="M985 560 L995 380 H1005 L1015 560 Z" fill="url(#wood)"/>
+<rect x="955" y="555" width="90" height="10" fill="#3a2716"/>
+<path d="M925 380 L1075 380 L1060 350 L940 350 Z" fill="#5c3f25" stroke="#3a2716" stroke-width="3"/>
+<path d="M945 352 Q1000 335 1000 352 Q1000 335 1055 352 L1050 372 Q1000 358 1000 372 Q1000 358 950 372 Z" fill="url(#paper)" stroke="#b9a983"/>
+<g stroke="#a8977a" stroke-width="1">
+<path d="M958 358 H990 M958 364 H988 M1010 358 H1042 M1010 364 H1040"/>
+</g>
+<!-- final holder card -->
+<g transform="rotate(3 1000 430)">
+<rect x="930" y="400" width="140" height="58" fill="url(#paper)" stroke="#b9a983"/>
+<text x="944" y="424" font-size="14" fill="#3b2c1c" font-style="italic">final holder:</text>
+<path d="M944 444 H1056" stroke="#8a3b2e" stroke-width="2" stroke-dasharray="6 5"/>
+</g>
+<text x="1000" y="490" text-anchor="middle" font-size="14" fill="#f0dfc0" font-style="italic">"…or else hereafter</text>
+<text x="1000" y="508" text-anchor="middle" font-size="14" fill="#f0dfc0" font-style="italic">for ever hold his peace"</text>
+</g>
+
+<!-- dashed chain: notices → doorway → lectern -->
+<path d="M300 360 C400 330, 470 420, 520 430" fill="none" stroke="#f3d79a" stroke-width="2.5" stroke-dasharray="8 7" opacity="0.85"/>
+<path d="M690 420 C780 400, 860 420, 930 428" fill="none" stroke="#f3d79a" stroke-width="2.5" stroke-dasharray="8 7" opacity="0.85"/>
+<path d="M922 422 L932 428 L921 434" fill="none" stroke="#f3d79a" stroke-width="2.5"/>
+
+<!-- labels on ground -->
+<g font-size="15" fill="#d9c7a6" text-anchor="middle" font-style="italic">
+<text x="195" y="595">route · deadline · just impediment</text>
+<text x="600" y="595">watchers who know the couple</text>
+<text x="1000" y="595">the last one to ask</text>
+</g>
+</svg>
