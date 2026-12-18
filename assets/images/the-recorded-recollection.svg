@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Georgia, 'Times New Roman', serif">
+<title>The Recorded Recollection: a dim courtroom-brown desk with two sheets of paper beneath a wooden witness rail. The left sheet, labelled "sent", holds one crisp line in quotation marks, "I'll cap it at 3–4/day", with a small stamp reading "10:02 PM · Oct 21". The right sheet, labelled "received", holds only soft wavy paraphrase lines beginning "JJ's directive:", and an empty dashed box where a verbatim quote should be, marked "verbatim: —". Its date stamp reads "Oct 22", one day off. Title at top center reads "The Recorded Recollection" with the subtitle "a note can stand in for a memory only if it was fresh, and word for word".</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#231c18"/><stop offset="1" stop-color="#3a2c22"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efdc"/><stop offset="1" stop-color="#e2d5b6"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4e2c"/><stop offset="1" stop-color="#4e301a"/></linearGradient>
+<filter id="soft" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.45"/></filter>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<!-- lamp glow -->
+<ellipse cx="600" cy="380" rx="520" ry="230" fill="#f3d9a0" opacity="0.035"/>
+
+<!-- title -->
+<text x="600" y="66" text-anchor="middle" font-size="44" fill="#f1e6cc" letter-spacing="1">The Recorded Recollection</text>
+<text x="600" y="100" text-anchor="middle" font-size="19" font-style="italic" fill="#c9b894">a note can stand in for a memory only if it was fresh, and word for word</text>
+
+<!-- witness rail -->
+<rect x="120" y="132" width="960" height="22" rx="6" fill="url(#wood)"/>
+<g fill="#5a381f">
+  <rect x="170" y="154" width="12" height="34"/><rect x="330" y="154" width="12" height="34"/>
+  <rect x="490" y="154" width="12" height="34"/><rect x="698" y="154" width="12" height="34"/>
+  <rect x="858" y="154" width="12" height="34"/><rect x="1018" y="154" width="12" height="34"/>
+</g>
+
+<!-- LEFT SHEET: sent -->
+<g filter="url(#shadow)" transform="rotate(-2 345 400)">
+  <rect x="150" y="200" width="390" height="370" rx="4" fill="url(#paper)"/>
+</g>
+<g transform="rotate(-2 345 400)">
+  <text x="176" y="236" font-size="15" fill="#8a7658" letter-spacing="3">SENT</text>
+  <g stroke="#c9b993" stroke-width="1">
+    <line x1="176" y1="270" x2="514" y2="270"/><line x1="176" y1="310" x2="514" y2="310"/>
+    <line x1="176" y1="350" x2="514" y2="350"/><line x1="176" y1="390" x2="514" y2="390"/>
+    <line x1="176" y1="430" x2="514" y2="430"/><line x1="176" y1="470" x2="514" y2="470"/>
+  </g>
+  <text x="178" y="302" font-size="40" fill="#2a2320">“</text>
+  <text x="204" y="303" font-size="23" fill="#1f1a17">I'll cap it at 3–4/day</text>
+  <text x="436" y="302" font-size="40" fill="#2a2320">”</text>
+  <g stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M182 342 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+    <path d="M182 382 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0"/>
+  </g>
+  <!-- time stamp -->
+  <g transform="translate(330 500) rotate(-6)">
+    <rect x="0" y="0" width="186" height="46" rx="5" fill="none" stroke="#9b2f2a" stroke-width="2.5"/>
+    <text x="93" y="30" text-anchor="middle" font-size="18" fill="#9b2f2a" font-family="'Courier New', monospace" font-weight="bold">10:02 PM · Oct 21</text>
+  </g>
+</g>
+
+<!-- RIGHT SHEET: received -->
+<g filter="url(#shadow)" transform="rotate(1.5 855 400)">
+  <rect x="660" y="200" width="390" height="370" rx="4" fill="url(#paper)"/>
+</g>
+<g transform="rotate(1.5 855 400)">
+  <text x="686" y="236" font-size="15" fill="#8a7658" letter-spacing="3">RECEIVED</text>
+  <!-- empty verbatim box -->
+  <rect x="686" y="258" width="338" height="58" rx="3" fill="none" stroke="#8a7658" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="700" y="294" font-size="20" fill="#8a7658" font-style="italic">verbatim: —</text>
+  <!-- paraphrase, soft -->
+  <g filter="url(#soft)">
+    <text x="688" y="360" font-size="20" fill="#5e5040">JJ's directive:</text>
+    <g stroke="#6b5b47" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.7">
+      <path d="M690 392 q20 -7 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+      <path d="M690 426 q20 -7 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+      <path d="M690 460 q20 -7 40 0 t40 0 t40 0 t40 0 t40 0"/>
+    </g>
+  </g>
+  <!-- date stamp, a day off -->
+  <g transform="translate(868 500) rotate(5)">
+    <rect x="0" y="0" width="132" height="46" rx="5" fill="none" stroke="#9b2f2a" stroke-width="2.5" opacity="0.75"/>
+    <text x="66" y="30" text-anchor="middle" font-size="18" fill="#9b2f2a" font-family="'Courier New', monospace" font-weight="bold" opacity="0.75">Oct 22</text>
+  </g>
+</g>
+
+<!-- rule citation along the bottom -->
+<text x="600" y="610" text-anchor="middle" font-size="15" fill="#a8977a" letter-spacing="2">FRE 803(5) · MADE WHEN FRESH · ACCURATELY REFLECTS</text>
+</svg>
