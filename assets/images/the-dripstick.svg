@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1a2b"/>
+      <stop offset="0.65" stop-color="#2a3d5c"/>
+      <stop offset="1" stop-color="#c98b4f"/>
+    </linearGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa3ad"/>
+      <stop offset="0.5" stop-color="#e4e8ec"/>
+      <stop offset="1" stop-color="#8a929b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <!-- runway at the horizon -->
+  <polygon points="430,630 770,630 640,520 560,520" fill="#3b3b3b"/>
+  <g stroke="#f2f2f2" stroke-width="4">
+    <line x1="600" y1="625" x2="600" y2="605"/>
+    <line x1="600" y1="585" x2="600" y2="570"/>
+    <line x1="600" y1="552" x2="600" y2="542"/>
+    <line x1="600" y1="530" x2="600" y2="524"/>
+  </g>
+  <!-- silent glider: twin-engine jet, no exhaust -->
+  <g transform="translate(640,250) rotate(-7)" fill="#dfe6ee">
+    <path d="M-170,0 C-150,-14 120,-14 160,-4 L175,0 L160,6 C120,12 -150,12 -170,0 Z"/>
+    <path d="M-40,2 L40,2 L-30,70 L-55,70 Z"/>
+    <path d="M-40,-2 L40,-2 L-30,-48 L-50,-48 Z" opacity="0.7"/>
+    <path d="M-160,-2 L-140,-2 L-175,-45 L-185,-45 Z"/>
+    <ellipse cx="-10" cy="36" rx="18" ry="6" fill="#aab4bf"/>
+    <ellipse cx="-10" cy="-22" rx="16" ry="5" fill="#aab4bf" opacity="0.7"/>
+  </g>
+  <!-- the dripstick with two scales -->
+  <g transform="translate(160,70)">
+    <rect x="0" y="0" width="70" height="480" rx="6" fill="url(#stick)" stroke="#5c646d" stroke-width="2"/>
+    <rect x="0" y="300" width="70" height="180" rx="6" fill="#d9a441" opacity="0.55"/>
+    <g stroke="#2b3036" stroke-width="2">
+      <line x1="0" y1="40" x2="22" y2="40"/><line x1="0" y1="80" x2="14" y2="80"/>
+      <line x1="0" y1="120" x2="22" y2="120"/><line x1="0" y1="160" x2="14" y2="160"/>
+      <line x1="0" y1="200" x2="22" y2="200"/><line x1="0" y1="240" x2="14" y2="240"/>
+      <line x1="0" y1="280" x2="22" y2="280"/><line x1="0" y1="320" x2="14" y2="320"/>
+      <line x1="0" y1="360" x2="22" y2="360"/><line x1="0" y1="400" x2="14" y2="400"/>
+      <line x1="0" y1="440" x2="22" y2="440"/>
+      <line x1="70" y1="60" x2="52" y2="60"/><line x1="70" y1="150" x2="52" y2="150"/>
+      <line x1="70" y1="240" x2="52" y2="240"/><line x1="70" y1="330" x2="52" y2="330"/>
+      <line x1="70" y1="420" x2="52" y2="420"/>
+    </g>
+    <line x1="-20" y1="300" x2="90" y2="300" stroke="#d9a441" stroke-width="3" stroke-dasharray="6 5"/>
+  </g>
+  <!-- the derivation, with the wrong joint circled -->
+  <g font-family="Courier New, monospace" fill="#f4efe6">
+    <text x="300" y="455" font-size="30">7,682 L</text>
+    <text x="300" y="495" font-size="30">× <tspan fill="#ffb3a1">1.77</tspan> = 13,597 "kg"</text>
+    <text x="300" y="545" font-size="22" fill="#cfd6de">should be × 0.80 kg/L</text>
+    <ellipse cx="368" cy="485" rx="44" ry="26" fill="none" stroke="#ff6f59" stroke-width="3"/>
+  </g>
+  <text x="1150" y="80" text-anchor="end" font-family="Georgia, serif" font-size="56" fill="#f4efe6">The Dripstick</text>
+  <text x="1150" y="118" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#cfd6de">a number with its working has an address</text>
+</svg>
