@@ -11,10 +11,10 @@
   --paper:        #15130f;
   --paper-raised: #1f1b14;
   --paper-sunken: #0d0b08;
-  /* --- ink becomes warm gold/amber --- */
-  --ink:    #f2c66a;
-  --ink-2:  #d9b877;
-  --ink-3:  #a98f5a;
+  /* --- ink: cream for body text, gold reserved for accents/links --- */
+  --ink:    #ede0c4;
+  --ink-2:  #c8b88a;
+  --ink-3:  #9a8860;
   --ink-4:  #6b5a36;
   /* --- links / brand go amber so they read on dark --- */
   --pine:      #e0a339;
