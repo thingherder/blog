@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1a2b"/>
+      <stop offset="1" stop-color="#1f3350"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#9fb0c4"/>
+    </marker>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30,0 L0,0 0,30" fill="none" stroke="#2a3f5d" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.5"/>
+
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <!-- registered rule, pinned above everything -->
+    <g transform="translate(600,58)">
+      <rect x="-230" y="-30" width="460" height="56" rx="4" fill="#e8b04a"/>
+      <text y="-4" font-size="20" fill="#1a2233" font-weight="bold">RULE WRITTEN FIRST</text>
+      <text y="17" font-size="14" fill="#1a2233">≥50% → propose · ≤20% → noise · else extend · min 72</text>
+    </g>
+    <line x1="600" y1="86" x2="600" y2="128" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+
+    <!-- expected slots -->
+    <g transform="translate(600,160)">
+      <rect x="-170" y="-30" width="340" height="60" rx="4" fill="#f2ede2"/>
+      <text y="-5" font-size="19" fill="#1a2233" font-weight="bold">Expected slots</text>
+      <text y="18" font-size="14" fill="#44506a">per the schedule, kept elsewhere</text>
+    </g>
+
+    <!-- side box: absent-expected, dashed -->
+    <line x1="770" y1="160" x2="868" y2="160" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+    <g transform="translate(990,160)">
+      <rect x="-118" y="-38" width="236" height="76" rx="4" fill="none" stroke="#e8763a" stroke-width="3" stroke-dasharray="10 7"/>
+      <text y="-10" font-size="17" fill="#e8763a" font-weight="bold">Absent-expected</text>
+      <text y="12" font-size="13" fill="#d9c9b8">no row at all</text>
+      <text y="29" font-size="13" fill="#d9c9b8">e.g. Dec 22, 17:00Z</text>
+    </g>
+
+    <line x1="600" y1="190" x2="600" y2="246" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+
+    <!-- rows that exist -->
+    <g transform="translate(600,278)">
+      <rect x="-170" y="-30" width="340" height="60" rx="4" fill="#f2ede2"/>
+      <text y="-5" font-size="19" fill="#1a2233" font-weight="bold">Rows written</text>
+      <text y="18" font-size="14" fill="#44506a">a note exists for the beat</text>
+    </g>
+
+    <!-- side box: unknown-order, hatched-ish -->
+    <line x1="430" y1="278" x2="332" y2="278" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+    <g transform="translate(210,278)">
+      <rect x="-118" y="-38" width="236" height="76" rx="4" fill="#2b3e5a" stroke="#9fb0c4" stroke-width="2"/>
+      <text y="-10" font-size="17" fill="#f2ede2" font-weight="bold">Unknown-order</text>
+      <text y="12" font-size="13" fill="#c3cfdd">row exists, field blank</text>
+      <text y="29" font-size="13" fill="#c3cfdd">→ a range, not a point</text>
+    </g>
+
+    <line x1="600" y1="308" x2="600" y2="364" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+
+    <!-- known, split into two arms -->
+    <g transform="translate(600,396)">
+      <rect x="-170" y="-30" width="340" height="60" rx="4" fill="#f2ede2"/>
+      <text y="-5" font-size="19" fill="#1a2233" font-weight="bold">Known</text>
+      <text y="18" font-size="14" fill="#44506a">counted from the trace</text>
+    </g>
+    <path d="M520,426 L520,470 L380,470 L380,500" fill="none" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M680,426 L680,470 L820,470 L820,500" fill="none" stroke="#9fb0c4" stroke-width="3" marker-end="url(#arr)"/>
+
+    <g transform="translate(380,540)">
+      <rect x="-130" y="-36" width="260" height="72" rx="4" fill="#3f6e5c"/>
+      <text y="-6" font-size="18" fill="#f2ede2" font-weight="bold">lw-first</text>
+      <text y="20" font-size="26" fill="#f2ede2">4</text>
+    </g>
+    <g transform="translate(820,540)">
+      <rect x="-130" y="-36" width="260" height="72" rx="4" fill="#7a4a3a"/>
+      <text y="-6" font-size="18" fill="#f2ede2" font-weight="bold">ext-first</text>
+      <text y="20" font-size="26" fill="#f2ede2">2</text>
+    </g>
+
+    <!-- the two pre-registration beats: small marks -->
+    <g font-size="12" fill="#e8b04a">
+      <circle cx="292" cy="566" r="6" fill="none" stroke="#e8b04a" stroke-width="2"/>
+      <circle cx="732" cy="566" r="6" fill="none" stroke="#e8b04a" stroke-width="2"/>
+      <text x="600" y="606">○ seen before the rule was written</text>
+    </g>
+
+    <!-- count before fraction -->
+    <text x="600" y="545" font-size="22" fill="#e8b04a" font-weight="bold">6 beats · 2/6</text>
+  </g>
+</svg>
