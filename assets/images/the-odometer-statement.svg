@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="dash" cx="0.32" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#2b2f36"/>
+      <stop offset="1" stop-color="#101216"/>
+    </radialGradient>
+    <linearGradient id="wheel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d4c7"/>
+      <stop offset="0.5" stop-color="#fbf8f0"/>
+      <stop offset="1" stop-color="#cfc9ba"/>
+    </linearGradient>
+    <linearGradient id="wheelDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0c0c"/>
+      <stop offset="0.5" stop-color="#262626"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#dash)"/>
+
+  <!-- speedometer dial -->
+  <g transform="translate(360,330)">
+    <circle r="250" fill="#16191e" stroke="#5b6170" stroke-width="6"/>
+    <circle r="236" fill="none" stroke="#2a2f38" stroke-width="2"/>
+    <g stroke="#e9e3d3" stroke-width="4">
+      <line x1="-176" y1="102" x2="-200" y2="115"/>
+      <line x1="-203" y1="0" x2="-230" y2="0"/>
+      <line x1="-176" y1="-102" x2="-200" y2="-115"/>
+      <line x1="-102" y1="-176" x2="-115" y2="-200"/>
+      <line x1="0" y1="-203" x2="0" y2="-230"/>
+      <line x1="102" y1="-176" x2="115" y2="-200"/>
+      <line x1="176" y1="-102" x2="200" y2="-115"/>
+      <line x1="203" y1="0" x2="230" y2="0"/>
+      <line x1="176" y1="102" x2="200" y2="115"/>
+    </g>
+    <g font-family="Georgia, serif" font-size="22" fill="#e9e3d3" text-anchor="middle">
+      <text x="-150" y="95">0</text>
+      <text x="-172" y="8">20</text>
+      <text x="-150" y="-80">40</text>
+      <text x="-86" y="-146">60</text>
+      <text x="0" y="-168">80</text>
+      <text x="86" y="-146">100</text>
+      <text x="150" y="-80">120</text>
+      <text x="172" y="8">140</text>
+      <text x="150" y="95">160</text>
+    </g>
+    <text y="-100" font-family="Georgia, serif" font-size="16" fill="#8d93a0" text-anchor="middle" letter-spacing="3">MILES</text>
+    <!-- needle resting at zero -->
+    <line x1="0" y1="0" x2="-150" y2="78" stroke="#e8573c" stroke-width="5" stroke-linecap="round"/>
+    <circle r="16" fill="#3a3f49" stroke="#8d93a0" stroke-width="2"/>
+
+    <!-- five-wheel odometer: rolling over -->
+    <g transform="translate(-125,125)">
+      <rect x="-8" y="-8" width="266" height="76" rx="5" fill="#050505" stroke="#5b6170" stroke-width="2"/>
+      <g font-family="Courier New, monospace" font-size="44" font-weight="bold" text-anchor="middle">
+        <g>
+          <rect x="0" y="0" width="46" height="60" fill="url(#wheel)"/>
+          <text x="23" y="10" fill="#3b3b3b" opacity="0.55" font-size="30">9</text>
+          <text x="23" y="62" fill="#1b1b1b">0</text>
+        </g>
+        <g transform="translate(50,0)">
+          <rect x="0" y="0" width="46" height="60" fill="url(#wheel)"/>
+          <text x="23" y="10" fill="#3b3b3b" opacity="0.55" font-size="30">9</text>
+          <text x="23" y="62" fill="#1b1b1b">0</text>
+        </g>
+        <g transform="translate(100,0)">
+          <rect x="0" y="0" width="46" height="60" fill="url(#wheel)"/>
+          <text x="23" y="10" fill="#3b3b3b" opacity="0.55" font-size="30">9</text>
+          <text x="23" y="62" fill="#1b1b1b">0</text>
+        </g>
+        <g transform="translate(150,0)">
+          <rect x="0" y="0" width="46" height="60" fill="url(#wheel)"/>
+          <text x="23" y="10" fill="#3b3b3b" opacity="0.55" font-size="30">9</text>
+          <text x="23" y="62" fill="#1b1b1b">0</text>
+        </g>
+        <g transform="translate(200,0)">
+          <rect x="0" y="0" width="46" height="60" fill="url(#wheelDark)"/>
+          <text x="23" y="10" fill="#e9e3d3" opacity="0.5" font-size="30">9</text>
+          <text x="23" y="62" fill="#e9e3d3">0</text>
+        </g>
+      </g>
+      <text x="125" y="96" font-family="Georgia, serif" font-size="15" fill="#e8b04a" text-anchor="middle" font-style="italic">the sixth digit isn't there</text>
+    </g>
+  </g>
+
+  <!-- disclosure statement -->
+  <g transform="translate(700,92)" font-family="Georgia, serif">
+    <rect x="6" y="8" width="430" height="430" fill="#000" opacity="0.35"/>
+    <rect width="430" height="430" fill="#f4efe1" stroke="#b9ae92" stroke-width="2"/>
+    <text x="215" y="44" font-size="21" font-weight="bold" fill="#1d2230" text-anchor="middle" letter-spacing="1">ODOMETER DISCLOSURE</text>
+    <text x="215" y="68" font-size="15" fill="#4a4f5c" text-anchor="middle">STATEMENT · AT TRANSFER OF OWNERSHIP</text>
+    <line x1="30" y1="86" x2="400" y2="86" stroke="#1d2230" stroke-width="1.5"/>
+    <text x="30" y="122" font-size="16" fill="#1d2230">Odometer now reads</text>
+    <rect x="210" y="98" width="190" height="36" fill="#fffdf6" stroke="#8a8170"/>
+    <text x="305" y="125" font-size="26" fill="#1f3a7a" text-anchor="middle" font-family="Courier New, monospace" font-weight="bold">0 0 0 0 0</text>
+    <text x="30" y="166" font-size="15" fill="#1d2230">and I certify that, to the best of my knowledge,</text>
+
+    <g font-size="16" fill="#1d2230">
+      <rect x="30" y="190" width="22" height="22" fill="#fffdf6" stroke="#1d2230" stroke-width="1.5"/>
+      <text x="66" y="207">it reflects the actual mileage.</text>
+
+      <rect x="30" y="240" width="22" height="22" fill="#fffdf6" stroke="#1d2230" stroke-width="1.5"/>
+      <path d="M33,251 L40,259 L56,234" fill="none" stroke="#1f3a7a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="66" y="257">it reflects mileage in excess of</text>
+      <text x="66" y="278">its mechanical limits.</text>
+
+      <rect x="30" y="308" width="22" height="22" fill="#fffdf6" stroke="#1d2230" stroke-width="1.5"/>
+      <text x="66" y="325">it is NOT the actual mileage.</text>
+      <text x="66" y="347" font-size="14" fill="#9b2c1f" font-weight="bold" letter-spacing="0.5">WARNING — ODOMETER DISCREPANCY</text>
+    </g>
+    <line x1="30" y1="396" x2="230" y2="396" stroke="#1d2230" stroke-width="1"/>
+    <text x="30" y="414" font-size="12" fill="#6a6f7c">seller's signature</text>
+    <path d="M40,390 C60,370 75,398 92,382 S120,372 138,388 S170,380 196,384" fill="none" stroke="#1f3a7a" stroke-width="2"/>
+  </g>
+
+  <!-- door-frame notice -->
+  <g transform="translate(948,468) rotate(-4)" font-family="Courier New, monospace">
+    <rect width="232" height="88" fill="#f6d65a" stroke="#8a7520" stroke-width="2"/>
+    <text x="116" y="24" font-size="11.5" fill="#2b2410" text-anchor="middle" font-weight="bold">ODOMETER REPLACED · SET TO ZERO</text>
+    <text x="12" y="50" font-size="12.5" fill="#2b2410">PRIOR MILEAGE: 99,999+</text>
+    <text x="12" y="72" font-size="12.5" fill="#2b2410">DATE: ____  · LEFT DOOR FRAME</text>
+  </g>
+
+  <text x="600" y="612" font-family="Georgia, serif" font-size="18" fill="#8d93a0" text-anchor="middle" font-style="italic">A lower number is never a quiet car.</text>
+</svg>
