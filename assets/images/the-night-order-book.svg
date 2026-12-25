@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.62" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#7a1c1c" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#3a0e10" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a33"/>
+      <stop offset="1" stop-color="#050a16"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8c9a6"/>
+      <stop offset="0.9" stop-color="#ecdfc0"/>
+      <stop offset="1" stop-color="#bfae88"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#d8c9a6"/>
+      <stop offset="0.9" stop-color="#ecdfc0"/>
+      <stop offset="1" stop-color="#bfae88"/>
+    </linearGradient>
+    <clipPath id="port"><circle cx="190" cy="170" r="98"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#night)"/>
+
+  <!-- porthole: night sea, one green sidelight far off -->
+  <g clip-path="url(#port)">
+    <rect x="80" y="60" width="220" height="220" fill="url(#sea)"/>
+    <line x1="80" y1="188" x2="300" y2="188" stroke="#1e2c4d" stroke-width="2"/>
+    <circle cx="150" cy="110" r="1.6" fill="#cfd8ff"/>
+    <circle cx="232" cy="96" r="1.2" fill="#cfd8ff"/>
+    <circle cx="205" cy="135" r="1" fill="#cfd8ff"/>
+    <circle cx="118" cy="146" r="1.1" fill="#cfd8ff"/>
+    <circle cx="246" cy="182" r="3" fill="#3cff8a"/>
+    <circle cx="246" cy="182" r="9" fill="#3cff8a" opacity="0.18"/>
+    <path d="M90 214 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#1b2a4a" stroke-width="2"/>
+    <path d="M90 240 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#16233f" stroke-width="2"/>
+  </g>
+  <circle cx="190" cy="170" r="98" fill="none" stroke="#7d6a45" stroke-width="14"/>
+  <circle cx="190" cy="170" r="110" fill="none" stroke="#3b3222" stroke-width="4"/>
+  <g fill="#9c8758">
+    <circle cx="190" cy="56" r="5"/><circle cx="190" cy="284" r="5"/>
+    <circle cx="76" cy="170" r="5"/><circle cx="304" cy="170" r="5"/>
+  </g>
+
+  <!-- chart table -->
+  <rect x="0" y="430" width="1200" height="200" fill="#1a130c"/>
+  <rect x="0" y="426" width="1200" height="8" fill="#3a2a18"/>
+  <rect width="1200" height="630" fill="url(#lamp)"/>
+
+  <!-- red chart lamp on a gooseneck -->
+  <path d="M760 0 L760 70 Q760 110 720 130" fill="none" stroke="#2c2c30" stroke-width="8" stroke-linecap="round"/>
+  <path d="M690 118 L752 138 L738 168 L676 148 Z" fill="#26262a"/>
+  <ellipse cx="707" cy="158" rx="30" ry="7" transform="rotate(18 707 158)" fill="#ff4a3a" opacity="0.85"/>
+
+  <!-- standing orders: a thick closed binder, pushed back into the dark -->
+  <g transform="translate(70,330)">
+    <rect x="0" y="0" width="330" height="110" rx="6" fill="#2a2018"/>
+    <rect x="0" y="0" width="330" height="22" rx="6" fill="#3a2c1e"/>
+    <g stroke="#6e5f45" stroke-width="1.2">
+      <line x1="14" y1="32" x2="316" y2="32"/><line x1="14" y1="40" x2="316" y2="40"/>
+      <line x1="14" y1="48" x2="316" y2="48"/><line x1="14" y1="56" x2="316" y2="56"/>
+      <line x1="14" y1="64" x2="316" y2="64"/><line x1="14" y1="72" x2="316" y2="72"/>
+      <line x1="14" y1="80" x2="316" y2="80"/><line x1="14" y1="88" x2="316" y2="88"/>
+      <line x1="14" y1="96" x2="316" y2="96"/>
+    </g>
+    <rect x="78" y="-38" width="184" height="34" rx="3" fill="#463624"/>
+    <text x="170" y="-16" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#a8946a">STANDING ORDERS</text>
+    <text x="165" y="135" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#6f6048">read once, on joining</text>
+  </g>
+
+  <!-- night order book: small, open, lit -->
+  <g transform="translate(560,250) rotate(-3)">
+    <rect x="-8" y="-6" width="476" height="232" rx="6" fill="#2b1a12"/>
+    <rect x="0" y="0" width="228" height="220" fill="url(#page)"/>
+    <rect x="232" y="0" width="228" height="220" fill="url(#page2)"/>
+    <line x1="230" y1="0" x2="230" y2="220" stroke="#8a7650" stroke-width="3"/>
+
+    <!-- left page: tonight -->
+    <text x="22" y="30" font-family="Georgia, serif" font-size="15" letter-spacing="1.5" fill="#4a2f1c">NIGHT ORDERS</text>
+    <text x="22" y="48" font-family="Georgia, serif" font-style="italic" font-size="12" fill="#6b4c30">25 Dec</text>
+    <g font-family="'Bradley Hand', 'Segoe Script', cursive" font-size="14" fill="#2b2a3a">
+      <text x="22" y="78">Course 284°</text>
+      <text x="22" y="102">Light ahead ~0300,</text>
+      <text x="22" y="122">fine on stbd bow.</text>
+    </g>
+    <rect x="16" y="140" width="200" height="54" rx="3" fill="#ff4a3a" opacity="0.16"/>
+    <g font-family="'Bradley Hand', 'Segoe Script', cursive" font-size="14" fill="#7a1a14">
+      <text x="22" y="162">Call me if in doubt,</text>
+      <text x="22" y="184">or CPA &lt; 2 nm.</text>
+    </g>
+
+    <!-- right page: initials at each relief -->
+    <text x="250" y="30" font-family="Georgia, serif" font-size="12" letter-spacing="1.5" fill="#4a2f1c">READ &amp; UNDERSTOOD</text>
+    <g stroke="#a8946a" stroke-width="1">
+      <line x1="250" y1="62" x2="440" y2="62"/>
+      <line x1="250" y1="98" x2="440" y2="98"/>
+      <line x1="250" y1="134" x2="440" y2="134"/>
+      <line x1="250" y1="170" x2="440" y2="170"/>
+    </g>
+    <g font-family="Georgia, serif" font-size="12" fill="#6b4c30">
+      <text x="252" y="56">20–24</text>
+      <text x="252" y="92">00–04</text>
+      <text x="252" y="128">04–08</text>
+    </g>
+    <g font-family="'Bradley Hand', 'Segoe Script', cursive" font-size="17" fill="#2b2a3a">
+      <text x="350" y="57">J.M.</text>
+      <text x="356" y="93">R.k.</text>
+    </g>
+    <path d="M350 126 q8 -10 16 0 t16 0" fill="none" stroke="#2b2a3a" stroke-width="1.6"/>
+  </g>
+
+  <!-- title -->
+  <text x="1140" y="560" text-anchor="end" font-family="Georgia, serif" font-size="44" fill="#ecdfc0">The Night Order Book</text>
+  <text x="1140" y="596" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#b49b6c">write for the reader at 0400, not for the archive</text>
+</svg>
